@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+/data/*
+!/data/synthetic/
+/private/
+*.pt
+*.pth
+*.ckpt
+/work/
+/results/
+.pytest_cache/

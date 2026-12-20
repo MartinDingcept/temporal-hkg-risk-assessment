@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "orders": 2500,
+  "people": 528,
+  "people_by_table": {
+    "common": 480,
+    "risk": 48
+  },
+  "outlets": 96,
+  "cities": 4,
+  "cross_city_orders": 1874,
+  "pickup_orders": 313,
+  "risk_orders": 125,
+  "risk_types": {
+    "无": 2375,
+    "涉恐": 25,
+    "涉毒": 38,
+    "涉爆": 62
+  },
+  "risk_levels": {
+    "中风险": 36,
+    "低风险": 27,
+    "无": 2375,
+    "高风险": 62
+  },
+  "directed_links": 1356,
+  "links_with_multiple_orders": 432
+}
